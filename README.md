@@ -1,0 +1,1 @@
+Reads JSONL HAR timing entries recorded over SSH tunnels, sorts latency rows, and writes CSV while exiting cleanly on empty input.
